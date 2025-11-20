@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
@@ -13,7 +13,7 @@ import FaqBase from '@/components/sections/faq/FaqBase';
 import BlogCardOne from '@/components/sections/blog/BlogCardOne';
 import ContactCenterForm from '@/components/sections/contact/ContactCenterForm';
 import FooterSocial from '@/components/sections/footer/FooterSocial';
-import { Zap, Target, Trophy, Users, Twitter, Instagram } from 'lucide-react';
+import { Zap, Target, Trophy, Users, Twitter, Instagram, Youtube, Facebook } from 'lucide-react';
 
 export default function F1TeamsPage() {
   return (
@@ -21,11 +21,11 @@ export default function F1TeamsPage() {
       defaultButtonVariant="text-stagger"
       defaultTextAnimation="entrance-slide"
       borderRadius="rounded"
-      contentWidth="85"
+      contentWidth="medium"
       sizing="medium"
-      background="dark"
+      background="circleGradient"
       cardStyle="glass-flat"
-      primaryButtonStyle="magnetic"
+      primaryButtonStyle="gradient"
       secondaryButtonStyle="outline"
       showBlurBottom={false}
     >
@@ -434,10 +434,10 @@ export default function F1TeamsPage() {
             }
           ]}
           socialLinks={[
-            { icon: "Twitter", href: "https://twitter.com/F1", ariaLabel: "Follow F1 on Twitter" },
-            { icon: "Instagram", href: "https://instagram.com/f1", ariaLabel: "Follow F1 on Instagram" },
-            { icon: "Youtube", href: "https://youtube.com/F1", ariaLabel: "Subscribe to F1 YouTube" },
-            { icon: "Facebook", href: "https://facebook.com/Formula1", ariaLabel: "Like F1 on Facebook" }
+            { icon: Twitter, href: "https://twitter.com/F1", ariaLabel: "Follow F1 on Twitter" },
+            { icon: Instagram, href: "https://instagram.com/f1", ariaLabel: "Follow F1 on Instagram" },
+            { icon: Youtube, href: "https://youtube.com/F1", ariaLabel: "Subscribe F1 YouTube" },
+            { icon: Facebook, href: "https://facebook.com/Formula1", ariaLabel: "Like F1 on Facebook" }
           ]}
           copyrightText="© 2024 F1 Teams Hub. All rights reserved."
         />
